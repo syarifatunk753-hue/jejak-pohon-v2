@@ -1,0 +1,141 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#153827" />
+    <meta name="color-scheme" content="light" />
+    <meta
+      name="description"
+      content="Jejak Pohon adalah katalog cerita dan peta interaktif pohon-pohon teduh serta titik rindang di sekitar kota. Jelajahi cerita warga, tandai pohon favoritmu, dan bagikan keteduhannya."
+    />
+    <title>Jejak Pohon â€” Katalog pohon teduh &amp; cerita kota</title>
+    <link rel="icon" type="image/svg+xml" href="./public/favicon.svg" />
+    <link rel="manifest" href="./public/manifest.webmanifest" />
+    <script>
+      document.documentElement.classList.add('js');
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#konten-utama" data-skip-link>Langsung ke konten utama</a>
+
+    <header class="site-header" id="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="#/" aria-label="Jejak Pohon â€” kembali ke beranda">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="34" height="34" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <path d="M32 11c-9.2 0-16.2 5.9-16.2 13.7 0 5 2.8 9.3 7.2 11.6-.2 4 1.7 7.3 4.5 9.5h9c2.8-2.2 4.7-5.5 4.5-9.5 4.4-2.3 7.2-6.6 7.2-11.6C48.2 16.9 41.2 11 32 11Z" />
+              <path d="M32 27v24M32 38l-6-5M32 45l6-5" />
+            </svg>
+          </span>
+          <span class="brand__text">
+            <span class="brand__name">Jejak Pohon</span>
+            <span class="brand__tag">Katalog keteduhan kota</span>
+          </span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Buka menu navigasi"
+        >
+          <span class="nav-toggle__bar" aria-hidden="true"></span>
+          <span class="nav-toggle__bar" aria-hidden="true"></span>
+          <span class="nav-toggle__bar" aria-hidden="true"></span>
+        </button>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Navigasi utama">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="#/" data-nav="home">Jelajah</a></li>
+            <li><a class="nav-link" href="#/tambah" data-nav="add">Tambah cerita</a></li>
+          </ul>
+
+          <div class="nav-auth" id="nav-auth">
+            <div class="nav-auth__group" data-auth="guest">
+              <a class="btn btn--ghost btn--sm" href="#/login">Masuk</a>
+              <a class="btn btn--solid btn--sm" href="#/register">Daftar</a>
+            </div>
+            <div class="nav-auth__group nav-user" data-auth="user" hidden>
+              <span class="user-chip">
+                <span class="user-chip__avatar" data-user-initials aria-hidden="true">JP</span>
+                <span class="user-chip__name" data-user-name></span>
+              </span>
+              <button class="btn btn--ghost btn--sm" type="button" id="logout-button">Keluar</button>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="konten-utama" class="main-content" tabindex="-1">
+      <div class="boot-screen" id="boot-screen" role="status">
+        <span class="spinner spinner--dark" aria-hidden="true"></span>
+        <p>Menyiapkan Jejak Pohon&hellip;</p>
+      </div>
+    </main>
+
+    <footer class="site-footer" id="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="#/" aria-label="Jejak Pohon â€” kembali ke beranda">
+            <span class="brand__mark" aria-hidden="true">
+              <svg viewBox="0 0 64 64" width="34" height="34" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M32 11c-9.2 0-16.2 5.9-16.2 13.7 0 5 2.8 9.3 7.2 11.6-.2 4 1.7 7.3 4.5 9.5h9c2.8-2.2 4.7-5.5 4.5-9.5 4.4-2.3 7.2-6.6 7.2-11.6C48.2 16.9 41.2 11 32 11Z" />
+                <path d="M32 27v24M32 38l-6-5M32 45l6-5" />
+              </svg>
+            </span>
+            <span class="brand__text">
+              <span class="brand__name">Jejak Pohon</span>
+              <span class="brand__tag">Katalog keteduhan kota</span>
+            </span>
+          </a>
+          <p class="footer-brand__copy">
+            Catatan warga tentang pohon-pohon teduh dan sudut rindang di sekitar Bandung.
+            Tempat berteduh sejenak, berbagi cerita, dan menjaga kota tetap sejuk.
+          </p>
+        </div>
+
+        <nav class="footer-col" aria-label="Tautan jelajah">
+          <h2 class="footer-title">Jelajah</h2>
+          <ul class="footer-list">
+            <li><a href="#/">Beranda &amp; peta</a></li>
+            <li><a href="#/tambah">Tambah cerita</a></li>
+            <li><a href="#/login">Masuk</a></li>
+            <li><a href="#/register">Daftar akun</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-col">
+          <h2 class="footer-title">Sumber peta</h2>
+          <ul class="footer-list">
+            <li><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a></li>
+            <li><a href="https://opentopomap.org" target="_blank" rel="noopener noreferrer">OpenTopoMap</a></li>
+            <li><a href="https://www.esri.com/en-us/arcgis/products/arcgis-online/overview" target="_blank" rel="noopener noreferrer">Esri World Imagery</a></li>
+            <li>Ilustrasi lokal (mode offline)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>&copy; <span data-year>2026</span> Jejak Pohon. Dibuat untuk warga yang suka berteduh.</p>
+        <p>Peta oleh Leaflet &middot; Cerita komunitas melalui Story API</p>
+      </div>
+    </footer>
+
+    <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="false"></div>
+    <p class="sr-only" id="route-announcer" role="status" aria-live="polite" aria-atomic="true"></p>
+
+    <noscript>
+      <div class="noscript">
+        <strong>JavaScript sedang dinonaktifkan.</strong>
+        Jejak Pohon membutuhkan JavaScript untuk menampilkan peta dan cerita interaktif. Aktifkan JavaScript,
+        lalu muat ulang halaman ini.
+      </div>
+    </noscript>
+
+    <script type="module" src="./scripts/index.js"></script>
+  </body>
+</html>
+

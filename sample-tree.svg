@@ -1,0 +1,274 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Pohon rindang di taman kota</title>
+  <desc id="desc">Ilustrasi sebuah pohon besar berdaun lebat di atas bukit hijau saat matahari sore bersinar.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#F9EFD9"/>
+      <stop offset="0.55" stop-color="#F1E2C5"/>
+      <stop offset="1" stop-color="#E4D2B0"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#F8D48B" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#F3C374" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#F3C374" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hillFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C9D8B8"/>
+      <stop offset="1" stop-color="#AFC59D"/>
+    </linearGradient>
+    <linearGradient id="hillMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9DB78A"/>
+      <stop offset="1" stop-color="#7E9F72"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7FA172"/>
+      <stop offset="1" stop-color="#4C7355"/>
+    </linearGradient>
+    <linearGradient id="trunk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5C4030"/>
+      <stop offset="0.55" stop-color="#76533A"/>
+      <stop offset="1" stop-color="#4B3325"/>
+    </linearGradient>
+    <linearGradient id="path" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F1DFBD"/>
+      <stop offset="1" stop-color="#D8BF94"/>
+    </linearGradient>
+    <linearGradient id="canopyDark" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#2E6548"/>
+      <stop offset="1" stop-color="#163D2B"/>
+    </linearGradient>
+    <linearGradient id="canopyMid" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#5A8A5F"/>
+      <stop offset="1" stop-color="#2A5E41"/>
+    </linearGradient>
+    <linearGradient id="canopyLight" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#93B47E"/>
+      <stop offset="1" stop-color="#5D8B5E"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#1B3526" flood-opacity="0.22"/>
+    </filter>
+    <clipPath id="frame">
+      <rect width="1200" height="800"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="800" fill="url(#sky)"/>
+
+    <!-- Matahari sore -->
+    <circle cx="928" cy="170" r="230" fill="url(#sunGlow)"/>
+    <circle cx="928" cy="170" r="74" fill="#F6CE80"/>
+    <circle cx="928" cy="170" r="56" fill="#FBE2AA" opacity="0.7"/>
+    <g fill="none" stroke="#E9B86A" stroke-width="3" stroke-linecap="round" opacity="0.55">
+      <path d="M928 56v-24"/>
+      <path d="M1030 78l18-18"/>
+      <path d="M1054 170h24"/>
+      <path d="M1020 260l18 16"/>
+      <path d="M840 86l-16-16"/>
+    </g>
+
+    <!-- Awan tipis -->
+    <g fill="#FBF3E3" opacity="0.75">
+      <path d="M70 150c24-22 62-22 86-4 22-30 72-28 92 2 30-6 56 10 60 30H56c0-12 6-22 14-28Z"/>
+      <path d="M680 104c18-16 46-16 64-2 18-22 56-20 72 2 22-4 42 8 46 22H672c0-10 4-16 8-22Z" opacity="0.7"/>
+    </g>
+
+    <!-- Bukit jauh -->
+    <path d="M0 548c120-62 250-78 384-44 112 28 212 16 318-22 150-54 320-64 498 18v300H0V548Z" fill="url(#hillFar)"/>
+    <g fill="#A4BC91" opacity="0.8">
+      <circle cx="120" cy="540" r="46"/>
+      <circle cx="176" cy="528" r="58"/>
+      <circle cx="236" cy="546" r="40"/>
+      <circle cx="1010" cy="540" r="54"/>
+      <circle cx="1074" cy="524" r="64"/>
+      <circle cx="1136" cy="546" r="46"/>
+    </g>
+
+    <!-- Bukit tengah + pepohonan kecil -->
+    <path d="M0 612c158-66 316-72 486-32 168 40 314 36 466-10 90-26 166-26 248-6v236H0V612Z" fill="url(#hillMid)"/>
+    <g fill="#5B8262">
+      <path d="M84 602c-6-22 2-48 24-62 20 16 28 42 22 64-14 8-32 8-46-2Z"/>
+      <rect x="103" y="600" width="8" height="34" rx="4" fill="#3F5E49"/>
+      <path d="M178 616c-4-20 4-42 22-54 18 14 24 36 18 56-12 6-28 6-40-2Z"/>
+      <rect x="196" y="614" width="7" height="28" rx="3.5" fill="#3F5E49"/>
+      <path d="M1002 596c-8-28 2-62 30-80 26 20 36 54 28 82-18 10-40 10-58-2Z" fill="#4F7759"/>
+      <rect x="1026" y="590" width="10" height="44" rx="5" fill="#3F5E49"/>
+      <path d="M1098 612c-6-22 2-48 24-62 20 16 28 42 22 64-14 8-32 8-46-2Z" fill="#4F7759"/>
+      <rect x="1117" y="610" width="8" height="34" rx="4" fill="#3F5E49"/>
+      <path d="M668 604c-5-18 2-40 19-52 17 14 23 36 18 52-12 6-26 6-37 0Z" fill="#69936D"/>
+      <rect x="683" y="602" width="7" height="28" rx="3.5" fill="#45654E"/>
+    </g>
+
+    <!-- Rumput depan -->
+    <path d="M0 672c170-44 348-42 534-14 208 32 406 30 666-26v168H0V672Z" fill="url(#grass)"/>
+
+    <!-- Jalan setapak -->
+    <path d="M714 800c-16-56 18-98 96-132 78-34 190-58 390-74v-22c-214 12-346 34-444 74-98 40-142 88-124 154H714Z" fill="url(#path)" opacity="0.92"/>
+    <path d="M760 800c-6-42 32-78 102-108 80-34 186-54 338-66" fill="none" stroke="#FFF6E3" stroke-width="6" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- Bayangan pohon -->
+    <ellipse cx="536" cy="672" rx="330" ry="46" fill="#173826" opacity="0.25" filter="url(#soft)"/>
+
+    <!-- Batang & cabang -->
+    <g filter="url(#shadow)">
+      <path d="M476 674c10-70 2-126-14-180-16-56-38-102-78-150l34-22c34 42 58 86 76 134 8-54 26-110 58-164l38 22c-32 54-50 108-58 162 34-44 82-84 148-120l22 34c-66 38-112 78-144 126-22 34-34 94-28 158-12 8-42 8-54 0Z" fill="url(#trunk)"/>
+      <path d="M504 664c6-62-2-124-18-178-12-40-28-76-52-108" fill="none" stroke="#9B7250" stroke-width="7" stroke-linecap="round" opacity="0.5"/>
+      <path d="M548 428c22-38 60-72 112-102" fill="none" stroke="#9B7250" stroke-width="6" stroke-linecap="round" opacity="0.4"/>
+      <path d="M478 674c-22 4-42 0-58-12M594 674c22 4 42 0 58-12M462 666c-16 12-34 16-52 14M610 666c16 12 34 16 52 14" fill="none" stroke="#4B3325" stroke-width="11" stroke-linecap="round"/>
+      <path d="M522 498c14 10 28 10 42 0" fill="none" stroke="#3E2B20" stroke-width="7" stroke-linecap="round" opacity="0.6"/>
+    </g>
+
+    <!-- Kanopi belakang -->
+    <path d="M134 360c-44-54-30-136 40-166 6-70 82-118 158-98 46-58 148-70 216-26 70-40 174-24 214 44 84-2 156 50 158 126 78 24 116 110 74 178 44 66 12 156-62 174-20 62-104 96-170 64-54 48-150 52-212 12-66 40-170 28-218-22-78 14-152-34-162-104-52-20-76-58-78-100 12-24 22-48 42-82Z" fill="url(#canopyDark)"/>
+
+    <!-- Gugusan daun tengah -->
+    <g>
+      <circle cx="242" cy="248" r="96" fill="url(#canopyMid)"/>
+      <circle cx="366" cy="172" r="112" fill="url(#canopyMid)"/>
+      <circle cx="528" cy="142" r="122" fill="url(#canopyMid)"/>
+      <circle cx="694" cy="174" r="112" fill="url(#canopyMid)"/>
+      <circle cx="842" cy="232" r="100" fill="url(#canopyMid)"/>
+      <circle cx="932" cy="332" r="82" fill="url(#canopyMid)"/>
+      <circle cx="182" cy="352" r="72" fill="url(#canopyMid)"/>
+      <circle cx="310" cy="364" r="88" fill="url(#canopyMid)"/>
+      <circle cx="470" cy="332" r="102" fill="url(#canopyMid)"/>
+      <circle cx="630" cy="340" r="106" fill="url(#canopyMid)"/>
+      <circle cx="786" cy="372" r="92" fill="url(#canopyMid)"/>
+      <circle cx="884" cy="424" r="62" fill="url(#canopyMid)"/>
+      <circle cx="306" cy="462" r="62" fill="#2A5E41"/>
+      <circle cx="512" cy="440" r="74" fill="#2A5E41"/>
+      <circle cx="702" cy="448" r="68" fill="#2A5E41"/>
+    </g>
+
+    <!-- Aksen daun terang -->
+    <g>
+      <circle cx="286" cy="196" r="58" fill="url(#canopyLight)"/>
+      <circle cx="428" cy="148" r="72" fill="url(#canopyLight)"/>
+      <circle cx="594" cy="116" r="68" fill="url(#canopyLight)"/>
+      <circle cx="744" cy="162" r="62" fill="url(#canopyLight)"/>
+      <circle cx="862" cy="238" r="50" fill="url(#canopyLight)"/>
+      <circle cx="388" cy="274" r="62" fill="url(#canopyLight)"/>
+      <circle cx="548" cy="258" r="70" fill="url(#canopyLight)"/>
+      <circle cx="702" cy="286" r="58" fill="url(#canopyLight)"/>
+      <circle cx="228" cy="330" r="42" fill="url(#canopyLight)"/>
+      <circle cx="818" cy="354" r="42" fill="url(#canopyLight)"/>
+    </g>
+
+    <!-- Cahaya & celah langit di kanopi -->
+    <g fill="#F8DC9E" opacity="0.8">
+      <circle cx="902" cy="268" r="10"/>
+      <circle cx="866" cy="300" r="6"/>
+      <circle cx="934" cy="310" r="7"/>
+      <circle cx="802" cy="212" r="7"/>
+      <circle cx="756" cy="240" r="5"/>
+      <circle cx="650" cy="210" r="5"/>
+    </g>
+
+    <!-- Daun-daun kecil (tekstur) -->
+    <g fill="#C9DCAE" opacity="0.72">
+      <ellipse cx="250" cy="172" rx="14" ry="6" transform="rotate(-32 250 172)"/>
+      <ellipse cx="326" cy="130" rx="15" ry="6" transform="rotate(-18 326 130)"/>
+      <ellipse cx="398" cy="106" rx="14" ry="6" transform="rotate(-24 398 106)"/>
+      <ellipse cx="478" cy="82" rx="15" ry="6" transform="rotate(-12 478 82)"/>
+      <ellipse cx="558" cy="72" rx="14" ry="6" transform="rotate(-6 558 72)"/>
+      <ellipse cx="642" cy="94" rx="15" ry="6" transform="rotate(8 642 94)"/>
+      <ellipse cx="722" cy="118" rx="14" ry="6" transform="rotate(18 722 118)"/>
+      <ellipse cx="808" cy="162" rx="15" ry="6" transform="rotate(24 808 162)"/>
+      <ellipse cx="878" cy="224" rx="14" ry="6" transform="rotate(34 878 224)"/>
+      <ellipse cx="332" cy="228" rx="14" ry="6" transform="rotate(-22 332 228)"/>
+      <ellipse cx="450" cy="196" rx="15" ry="6" transform="rotate(-14 450 196)"/>
+      <ellipse cx="560" cy="180" rx="14" ry="6" transform="rotate(-4 560 180)"/>
+      <ellipse cx="666" cy="206" rx="15" ry="6" transform="rotate(14 666 206)"/>
+      <ellipse cx="766" cy="248" rx="14" ry="6" transform="rotate(22 766 248)"/>
+      <ellipse cx="396" cy="322" rx="14" ry="6" transform="rotate(-18 396 322)"/>
+      <ellipse cx="508" cy="316" rx="15" ry="6" transform="rotate(-8 508 316)"/>
+      <ellipse cx="618" cy="318" rx="14" ry="6" transform="rotate(6 618 318)"/>
+      <ellipse cx="742" cy="340" rx="15" ry="6" transform="rotate(18 742 340)"/>
+    </g>
+    <g fill="#184330" opacity="0.55">
+      <ellipse cx="212" cy="224" rx="13" ry="6" transform="rotate(24 212 224)"/>
+      <ellipse cx="288" cy="402" rx="13" ry="6" transform="rotate(16 288 402)"/>
+      <ellipse cx="382" cy="470" rx="13" ry="6" transform="rotate(-8 382 470)"/>
+      <ellipse cx="454" cy="378" rx="13" ry="6" transform="rotate(-20 454 378)"/>
+      <ellipse cx="576" cy="404" rx="13" ry="6" transform="rotate(-6 576 404)"/>
+      <ellipse cx="676" cy="452" rx="13" ry="6" transform="rotate(12 676 452)"/>
+      <ellipse cx="800" cy="446" rx="13" ry="6" transform="rotate(28 800 446)"/>
+      <ellipse cx="870" cy="386" rx="13" ry="6" transform="rotate(38 870 386)"/>
+      <ellipse cx="150" cy="370" rx="13" ry="6" transform="rotate(-26 150 370)"/>
+    </g>
+
+    <!-- Semak kiri bawah -->
+    <g>
+      <path d="M0 800V620c44-8 82 8 108 44 30-26 74-20 96 14 34-4 62 20 68 52 30 10 46 40 42 70H0Z" fill="#2C5A40"/>
+      <g fill="#4D7C59">
+        <ellipse cx="46" cy="646" rx="40" ry="14" transform="rotate(-40 46 646)"/>
+        <ellipse cx="110" cy="668" rx="44" ry="15" transform="rotate(-22 110 668)"/>
+        <ellipse cx="174" cy="690" rx="46" ry="15" transform="rotate(-12 174 690)"/>
+        <ellipse cx="238" cy="718" rx="42" ry="14" transform="rotate(-4 238 718)"/>
+      </g>
+      <g fill="#7DA174">
+        <ellipse cx="76" cy="682" rx="38" ry="13" transform="rotate(-34 76 682)"/>
+        <ellipse cx="142" cy="706" rx="40" ry="13" transform="rotate(-18 142 706)"/>
+        <ellipse cx="204" cy="734" rx="38" ry="12" transform="rotate(-8 204 734)"/>
+      </g>
+    </g>
+
+    <!-- Semak kanan bawah -->
+    <g>
+      <path d="M1200 800V648c-46-10-88 8-112 44-34-22-78-12-98 22-32 0-56 22-62 50-24 8-36 22-38 36h310Z" fill="#356449"/>
+      <g fill="#5F8D66">
+        <ellipse cx="1140" cy="678" rx="40" ry="14" transform="rotate(28 1140 678)"/>
+        <ellipse cx="1080" cy="702" rx="42" ry="14" transform="rotate(18 1080 702)"/>
+        <ellipse cx="1018" cy="728" rx="42" ry="14" transform="rotate(8 1018 728)"/>
+      </g>
+      <g fill="#96B78B">
+        <ellipse cx="1112" cy="712" rx="34" ry="12" transform="rotate(22 1112 712)"/>
+        <ellipse cx="1048" cy="740" rx="36" ry="12" transform="rotate(10 1048 740)"/>
+      </g>
+    </g>
+
+    <!-- Bunga-bunga kecil -->
+    <g>
+      <circle cx="286" cy="734" r="7" fill="#E7B45A"/>
+      <circle cx="262" cy="756" r="5" fill="#E7B45A"/>
+      <circle cx="314" cy="760" r="4.5" fill="#D77C4D"/>
+      <circle cx="940" cy="744" r="6" fill="#E7B45A"/>
+      <circle cx="968" cy="764" r="4.5" fill="#D77C4D"/>
+      <circle cx="902" cy="770" r="4" fill="#E7B45A"/>
+    </g>
+
+    <!-- Bangku taman kecil di bawah pohon -->
+    <g transform="translate(742 588)">
+      <rect x="0" y="24" width="124" height="11" rx="5" fill="#A97C4E"/>
+      <rect x="0" y="6" width="124" height="10" rx="5" fill="#BD8C59"/>
+      <rect x="10" y="34" width="8" height="30" rx="3" fill="#3D4B3D"/>
+      <rect x="106" y="34" width="8" height="30" rx="3" fill="#3D4B3D"/>
+      <rect x="8" y="-18" width="8" height="30" rx="3" fill="#3D4B3D"/>
+      <rect x="108" y="-18" width="8" height="30" rx="3" fill="#3D4B3D"/>
+      <rect x="8" y="-16" width="108" height="8" rx="4" fill="#BD8C59"/>
+    </g>
+
+    <!-- Burung-burung -->
+    <g fill="none" stroke="#33503F" stroke-width="4" stroke-linecap="round" opacity="0.65">
+      <path d="M646 88c12-12 22-12 32 0 10-12 20-12 32 0"/>
+      <path d="M716 62c8-8 15-8 22 0 7-8 14-8 22 0"/>
+    </g>
+
+    <!-- Cahaya hangat dari kanan -->
+    <path d="M1200 0v360c-86-70-164-154-238-260-40-56-64-94-84-100H1200Z" fill="#F8D995" opacity="0.18"/>
+
+    <!-- Daun dekoratif kiri atas -->
+    <g fill="#1C4733">
+      <path d="M0 0h190c-18 56-58 98-116 124C40 138 18 144 0 158V0Z"/>
+      <g fill="#3D7052">
+        <ellipse cx="76" cy="44" rx="38" ry="12" transform="rotate(32 76 44)"/>
+        <ellipse cx="122" cy="74" rx="38" ry="12" transform="rotate(32 122 74)"/>
+        <ellipse cx="46" cy="96" rx="34" ry="11" transform="rotate(48 46 96)"/>
+      </g>
+    </g>
+  </g>
+</svg>

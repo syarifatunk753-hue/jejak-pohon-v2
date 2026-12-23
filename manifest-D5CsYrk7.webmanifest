@@ -1,0 +1,19 @@
+﻿{
+  "name": "Jejak Pohon — Katalog Pohon Teduh & Cerita Kota",
+  "short_name": "Jejak Pohon",
+  "description": "Katalog cerita dan peta interaktif pohon-pohon teduh serta titik rindang di sekitar kota.",
+  "start_url": "./#/",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f5",
+  "theme_color": "#153827",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
